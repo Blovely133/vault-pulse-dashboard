@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T03:00:24.052Z",
-  "generatedAt": "2026-12-02T03:00:24.052Z",
+  "updatedAt": "2026-12-02T03:15:14.946Z",
+  "generatedAt": "2026-12-02T03:15:14.946Z",
   "hasLiveData": true,
   "totals": {
-    "views": 14509115,
-    "sevenDayViews": 426717,
+    "views": 14509528,
+    "sevenDayViews": 422627,
     "audience": 14207,
-    "engagementRate": 2.8739035363309626
+    "engagementRate": 2.874057228800592
   },
   "platformTotals": {
-    "youtube": 6636453,
-    "tiktok": 976357,
-    "instagram": 6896305
+    "youtube": 6636454,
+    "tiktok": 976683,
+    "instagram": 6896391
   },
   "channels": [
     {
@@ -73,7 +73,7 @@
         "returningViewers": null
       },
       "tiktokSource": "direct",
-      "tiktokAuthExpiresAt": "2027-07-29T14:15:00.052Z"
+      "tiktokAuthExpiresAt": "2027-07-29T14:14:59.946Z"
     },
     {
       "id": 2,
@@ -91,11 +91,11 @@
       "youtube": {
         "connected": true,
         "connectionLabel": "Connected",
-        "views": 40712,
+        "views": 40713,
         "audience": 47,
         "videos": 27,
         "likes": 581,
-        "engagementRate": 1.5056985655335036
+        "engagementRate": 1.5056615822955814
       },
       "tiktok": {
         "connected": true,
@@ -167,7 +167,7 @@
         "interactionsPerReel": 1.7804878048780488
       },
       "tiktokSource": "direct",
-      "tiktokAuthExpiresAt": "2027-07-29T14:16:05.052Z"
+      "tiktokAuthExpiresAt": "2027-07-29T14:16:03.946Z"
     },
     {
       "id": 3,
@@ -189,22 +189,22 @@
         "audience": 678,
         "videos": 113,
         "likes": 4112,
-        "engagementRate": 3.283840730967666
+        "engagementRate": 3.283814864992596
       },
       "tiktok": {
         "connected": true,
         "connectionLabel": "Connected",
-        "views": 827386,
+        "views": 827709,
         "audience": 951,
         "videos": 76,
-        "likes": 189489,
-        "engagementRate": 5.376813240736488,
+        "likes": 189537,
+        "engagementRate": 5.379426827544463,
         "source": "direct"
       },
       "instagram": {
         "connected": true,
         "connectionLabel": "Connected",
-        "views": 666889,
+        "views": 666897,
         "audience": null,
         "videos": 52,
         "likes": 31394,
@@ -213,12 +213,12 @@
         "saves": 3359,
         "shares": 3122,
         "totalInteractions": 38700,
-        "averageWatchTimeMs": 31168,
-        "totalWatchTimeMs": 20785360003,
+        "averageWatchTimeMs": 31167,
+        "totalWatchTimeMs": 20785390312,
         "engagementRate": 7.606685234578772,
-        "viewToReachRatio": 1.31080483447106,
+        "viewToReachRatio": 1.3108205588849817,
         "profileUrl": "https://www.instagram.com/sylvasblessing/",
-        "generatedAt": "2026-12-02T03:01:02+00:00"
+        "generatedAt": "2026-12-02T03:15:54+00:00"
       },
       "shortsAnalytics": {
         "choseToViewRate": null,
@@ -249,19 +249,19 @@
         "returningViewers": null
       },
       "instagramPerformance": {
-        "views": 666889,
+        "views": 666897,
         "reach": 508763,
         "reels": 52,
         "totalInteractions": 38700,
-        "averageWatchTimeMs": 31168,
-        "viewsPerReachedAccount": 1.31080483447106,
+        "averageWatchTimeMs": 31167,
+        "viewsPerReachedAccount": 1.3108205588849817,
         "engagementPerThousandReach": 76.06685234578772,
         "savesPerThousandReach": 6.602288295335942,
         "sharesPerThousandReach": 6.13645253290825,
         "interactionsPerReel": 744.2307692307693
       },
       "tiktokSource": "direct",
-      "tiktokAuthExpiresAt": "2027-07-29T14:17:57.052Z"
+      "tiktokAuthExpiresAt": "2027-07-29T14:17:55.946Z"
     },
     {
       "id": 4,
@@ -287,11 +287,11 @@
       "tiktok": {
         "connected": true,
         "connectionLabel": "Connected",
-        "views": 144160,
+        "views": 144163,
         "audience": 3961,
         "videos": 100,
-        "likes": 178122,
-        "engagementRate": 1.850027746947836,
+        "likes": 178126,
+        "engagementRate": 1.849989248281459,
         "source": "direct"
       },
       "instagram": {
@@ -354,7 +354,7 @@
         "interactionsPerReel": 9.7
       },
       "tiktokSource": "direct",
-      "tiktokAuthExpiresAt": "2027-07-29T18:54:50.052Z"
+      "tiktokAuthExpiresAt": "2027-07-29T18:54:47.946Z"
     },
     {
       "id": 5,
@@ -374,8 +374,8 @@
         "views": 2898569,
         "audience": 7230,
         "videos": 66,
-        "likes": 2488,
-        "engagementRate": 1.9386504958352917
+        "likes": 2489,
+        "engagementRate": 1.9401915534631418
       },
       "tiktok": {
         "connected": true,
@@ -390,21 +390,21 @@
       "instagram": {
         "connected": true,
         "connectionLabel": "Connected",
-        "views": 6222080,
+        "views": 6222158,
         "audience": null,
         "videos": 55,
-        "likes": 334452,
-        "reach": 4237376,
+        "likes": 334455,
+        "reach": 4237438,
         "comments": 3309,
         "saves": 24245,
         "shares": 34970,
-        "totalInteractions": 404699,
+        "totalInteractions": 404702,
         "averageWatchTimeMs": 34748,
-        "totalWatchTimeMs": 216205380264,
-        "engagementRate": 9.550698356718874,
-        "viewToReachRatio": 1.468380431663369,
+        "totalWatchTimeMs": 216208032316,
+        "engagementRate": 9.55062941333891,
+        "viewToReachRatio": 1.4683773544297285,
         "profileUrl": "https://www.instagram.com/fixedfightsshorts/",
-        "generatedAt": "2026-12-02T03:01:42+00:00"
+        "generatedAt": "2026-12-02T03:16:26+00:00"
       },
       "shortsAnalytics": {
         "choseToViewRate": null,
@@ -435,19 +435,19 @@
         "returningViewers": null
       },
       "instagramPerformance": {
-        "views": 6222080,
-        "reach": 4237376,
+        "views": 6222158,
+        "reach": 4237438,
         "reels": 55,
-        "totalInteractions": 404699,
+        "totalInteractions": 404702,
         "averageWatchTimeMs": 34748,
-        "viewsPerReachedAccount": 1.468380431663369,
-        "engagementPerThousandReach": 95.50698356718874,
-        "savesPerThousandReach": 5.721701354800707,
-        "sharesPerThousandReach": 8.25274887099941,
-        "interactionsPerReel": 7358.163636363636
+        "viewsPerReachedAccount": 1.4683773544297285,
+        "engagementPerThousandReach": 95.50629413338909,
+        "savesPerThousandReach": 5.721617637827386,
+        "sharesPerThousandReach": 8.252628121048616,
+        "interactionsPerReel": 7358.218181818182
       },
       "tiktokSource": "direct",
-      "tiktokAuthExpiresAt": "2027-07-29T19:14:58.052Z"
+      "tiktokAuthExpiresAt": "2027-07-29T19:14:55.946Z"
     },
     {
       "id": 6,
@@ -653,8 +653,8 @@
         "views": 2316062,
         "audience": 1000,
         "videos": 322,
-        "likes": 5622,
-        "engagementRate": 2.8527947846089714
+        "likes": 5623,
+        "engagementRate": 2.853426019870011
       },
       "tiktok": {
         "connected": false,
@@ -739,11 +739,11 @@
       "url": "https://www.youtube.com/watch?v=V4QgD3m1iJk",
       "publishedAt": "2026-12-01T16:00:34Z",
       "views": 567,
-      "likes": 23,
+      "likes": 24,
       "comments": 0,
       "shares": 0,
       "durationSeconds": 50,
-      "engagementRate": 4.056437389770723
+      "engagementRate": 4.232804232804233
     },
     {
       "id": "youtube:YmVl4yA1DXc",
@@ -753,12 +753,12 @@
       "title": "Where Steph Curry Was When He Made MVP History",
       "url": "https://www.youtube.com/watch?v=YmVl4yA1DXc",
       "publishedAt": "2026-12-01T16:00:09Z",
-      "views": 1209,
+      "views": 1219,
       "likes": 30,
       "comments": 0,
       "shares": 0,
       "durationSeconds": 32,
-      "engagementRate": 2.481389578163772
+      "engagementRate": 2.461033634126333
     },
     {
       "id": "youtube:hsYphl9koL0",
@@ -768,12 +768,12 @@
       "title": "Tyrese Maxey’s Two Very Different NBA Welcomes",
       "url": "https://www.youtube.com/watch?v=hsYphl9koL0",
       "publishedAt": "2026-11-30T16:00:32Z",
-      "views": 3532,
-      "likes": 65,
+      "views": 3560,
+      "likes": 66,
       "comments": 0,
       "shares": 0,
       "durationSeconds": 38,
-      "engagementRate": 1.840317100792752
+      "engagementRate": 1.853932584269663
     },
     {
       "id": "youtube:9p1CpMB1UWQ",
@@ -813,12 +813,12 @@
       "title": "Do You Know the Story of Patrick Mahomes's Wife?",
       "url": "https://www.youtube.com/watch?v=AzjBLsUKwYo",
       "publishedAt": "2026-11-29T16:00:04Z",
-      "views": 1817,
+      "views": 1821,
       "likes": 41,
-      "comments": 0,
+      "comments": 1,
       "shares": 0,
       "durationSeconds": 50,
-      "engagementRate": 2.2564667033571824
+      "engagementRate": 2.3064250411861615
     },
     {
       "id": "youtube:Nin7NDfPpOQ",
@@ -828,12 +828,12 @@
       "title": "The Work Behind Kyrie’s Left-Handed Game-Winner",
       "url": "https://www.youtube.com/watch?v=Nin7NDfPpOQ",
       "publishedAt": "2026-11-28T16:00:13Z",
-      "views": 8510,
+      "views": 8463,
       "likes": 323,
       "comments": 4,
       "shares": 0,
       "durationSeconds": 40,
-      "engagementRate": 3.8425381903642775
+      "engagementRate": 3.8638780574264446
     },
     {
       "id": "youtube:AQvNs97J--A",
@@ -993,12 +993,12 @@
       "title": "Do You Know the Story of Matt Damon's Wife?",
       "url": "https://www.youtube.com/watch?v=buXc6JHPHfk",
       "publishedAt": "2026-11-25T16:00:03Z",
-      "views": 1484,
+      "views": 1485,
       "likes": 25,
       "comments": 0,
       "shares": 0,
       "durationSeconds": 56,
-      "engagementRate": 1.6846361185983827
+      "engagementRate": 1.6835016835016834
     },
     {
       "id": "youtube:g5iCZRkBRBI",
@@ -1008,12 +1008,12 @@
       "title": "Do You Know the Story of Pierce Brosnan's Wife?",
       "url": "https://www.youtube.com/watch?v=g5iCZRkBRBI",
       "publishedAt": "2026-11-24T16:00:15Z",
-      "views": 74433,
+      "views": 74431,
       "likes": 985,
       "comments": 7,
       "shares": 0,
       "durationSeconds": 61,
-      "engagementRate": 1.332742197681136
+      "engagementRate": 1.332778009162849
     },
     {
       "id": "youtube:9fBH-XL07DQ",
@@ -1038,12 +1038,12 @@
       "title": "Do You Know the Story of Dirk Nowitzki's Wife?",
       "url": "https://www.youtube.com/watch?v=F0_yxIWCVGo",
       "publishedAt": "2026-11-23T16:00:15Z",
-      "views": 1195,
+      "views": 1194,
       "likes": 24,
       "comments": 0,
       "shares": 0,
       "durationSeconds": 55,
-      "engagementRate": 2.00836820083682
+      "engagementRate": 2.0100502512562812
     },
     {
       "id": "youtube:UdWVKdp5m5w",
@@ -1068,12 +1068,12 @@
       "title": "Do You Know the Story of Jason Kelce's Wife?",
       "url": "https://www.youtube.com/watch?v=kwe91Y_pk_k",
       "publishedAt": "2026-11-22T16:00:15Z",
-      "views": 4590,
+      "views": 4589,
       "likes": 114,
       "comments": 2,
       "shares": 0,
       "durationSeconds": 102,
-      "engagementRate": 2.52723311546841
+      "engagementRate": 2.527783830899978
     },
     {
       "id": "youtube:jjrZ-FuPTfk",
@@ -1083,12 +1083,12 @@
       "title": "Do You Know the Story of David Beckham's Wife?",
       "url": "https://www.youtube.com/watch?v=jjrZ-FuPTfk",
       "publishedAt": "2026-11-21T16:00:09Z",
-      "views": 1532,
+      "views": 1531,
       "likes": 29,
       "comments": 0,
       "shares": 0,
       "durationSeconds": 115,
-      "engagementRate": 1.8929503916449086
+      "engagementRate": 1.8941868060091442
     },
     {
       "id": "youtube:bmEQ37PyOhA",
@@ -1188,12 +1188,12 @@
       "title": "Do You Know the Story of Grant Hill's Wife?",
       "url": "https://www.youtube.com/watch?v=5uS2_htt-WQ",
       "publishedAt": "2026-11-17T16:00:33Z",
-      "views": 4046,
+      "views": 4047,
       "likes": 184,
       "comments": 4,
       "shares": 0,
       "durationSeconds": 141,
-      "engagementRate": 4.646564508156203
+      "engagementRate": 4.645416357795898
     },
     {
       "id": "youtube:vHY-Bdk_iDM",
@@ -1428,12 +1428,12 @@
       "title": "Ice Cube bought Kimberly a birthday BMW—and hid an engagement ring on the seat 💍 #IceCube #KimberlyWoodruff #CelebrityCouples #Proposal #LoveIsMessy",
       "url": "https://www.tiktok.com/@loveistomessy/video/7698753293413059870?utm_campaign=tt4d_open_api&utm_source=sbawuf7z4xsf4ic0jc",
       "publishedAt": "2026-11-13T00:00:00.000Z",
-      "views": 2581,
+      "views": 2583,
       "likes": 86,
       "comments": 1,
       "shares": 4,
       "durationSeconds": 57,
-      "engagementRate": 3.5257652072839987
+      "engagementRate": 3.523035230352303
     },
     {
       "id": "tiktok:7698752427247373598",
@@ -1883,12 +1883,12 @@
       "title": "Steve Harvey had doubts about Marjorie's Christmas ice-skating plan 😂 #SteveHarvey #MarjorieHarvey #LoveIsMessy",
       "url": "https://www.tiktok.com/@loveistomessy/video/7698741803343727903?utm_campaign=tt4d_open_api&utm_source=sbawuf7z4xsf4ic0jc",
       "publishedAt": "2026-11-04T18:00:00.000Z",
-      "views": 102856,
+      "views": 102857,
       "likes": 1940,
       "comments": 6,
       "shares": 44,
       "durationSeconds": 38,
-      "engagementRate": 1.9347437193746597
+      "engagementRate": 1.934724909340152
     },
     {
       "id": "instagram:18110972224913069",
@@ -2929,16 +2929,16 @@
       "url": "https://www.instagram.com/reel/Desm39XjskU/",
       "publishedAt": "2026-10-20T01:03:12+0000",
       "views": 789,
-      "reach": 560,
+      "reach": 561,
       "likes": 18,
       "comments": 1,
       "saves": 0,
       "shares": 1,
       "totalInteractions": 20,
-      "averageWatchTimeMs": 18880,
-      "totalWatchTimeMs": 10592086,
-      "engagementRate": 3.571428571428571,
-      "viewToReachRatio": 1.4089285714285715
+      "averageWatchTimeMs": 18904,
+      "totalWatchTimeMs": 10624351,
+      "engagementRate": 3.5650623885918007,
+      "viewToReachRatio": 1.4064171122994653
     },
     {
       "id": "tiktok:7692422871162850591",
@@ -3458,7 +3458,7 @@
       "title": "Jalen’s Wife Thought He Played JV 😂",
       "url": "https://www.instagram.com/reel/Dd7rsQUEr-0/",
       "publishedAt": "2026-10-01T01:02:31+0000",
-      "views": 267278,
+      "views": 267281,
       "reach": 162845,
       "likes": 4290,
       "comments": 38,
@@ -3466,9 +3466,9 @@
       "shares": 311,
       "totalInteractions": 5198,
       "averageWatchTimeMs": 33316,
-      "totalWatchTimeMs": 5366010646,
+      "totalWatchTimeMs": 5366052065,
       "engagementRate": 3.191992385397157,
-      "viewToReachRatio": 1.6413030796155854
+      "viewToReachRatio": 1.6413215020418188
     },
     {
       "id": "instagram:18038872424645730",
@@ -487766,6 +487766,169 @@
       "videos": 322,
       "likes": 5622,
       "engagementRate": 2.8527947846089714
+    },
+    {
+      "channelId": 1,
+      "platform": "youtube",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 53064,
+      "audience": 141,
+      "videos": 48,
+      "likes": 476,
+      "engagementRate": 2.1079504011670314
+    },
+    {
+      "channelId": 1,
+      "platform": "tiktok",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 4082,
+      "audience": 15,
+      "videos": 48,
+      "likes": 385,
+      "engagementRate": 0.8819206271435571
+    },
+    {
+      "channelId": 2,
+      "platform": "youtube",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 40713,
+      "audience": 47,
+      "videos": 27,
+      "likes": 581,
+      "engagementRate": 1.5056615822955814
+    },
+    {
+      "channelId": 2,
+      "platform": "tiktok",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 480,
+      "audience": 11,
+      "videos": 28,
+      "likes": 99,
+      "engagementRate": 21.25
+    },
+    {
+      "channelId": 2,
+      "platform": "instagram",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 4708,
+      "audience": null,
+      "videos": 41,
+      "likes": 63,
+      "reach": 3767,
+      "engagementRate": 1.9378816033979296
+    },
+    {
+      "channelId": 3,
+      "platform": "youtube",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 1158038,
+      "audience": 678,
+      "videos": 113,
+      "likes": 4112,
+      "engagementRate": 3.283814864992596
+    },
+    {
+      "channelId": 3,
+      "platform": "tiktok",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 827709,
+      "audience": 951,
+      "videos": 76,
+      "likes": 189537,
+      "engagementRate": 5.379426827544463
+    },
+    {
+      "channelId": 3,
+      "platform": "instagram",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 666897,
+      "audience": null,
+      "videos": 52,
+      "likes": 31394,
+      "reach": 508763,
+      "engagementRate": 7.606685234578772
+    },
+    {
+      "channelId": 4,
+      "platform": "youtube",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 150060,
+      "audience": 101,
+      "videos": 37,
+      "likes": 1922,
+      "engagementRate": 1.493299392468384
+    },
+    {
+      "channelId": 4,
+      "platform": "tiktok",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 144163,
+      "audience": 3961,
+      "videos": 100,
+      "likes": 178126,
+      "engagementRate": 1.849989248281459
+    },
+    {
+      "channelId": 5,
+      "platform": "youtube",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 2898569,
+      "audience": 7230,
+      "videos": 66,
+      "likes": 2489,
+      "engagementRate": 1.9401915534631418
+    },
+    {
+      "channelId": 5,
+      "platform": "tiktok",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 249,
+      "audience": 7,
+      "videos": 2,
+      "likes": 18,
+      "engagementRate": 8.835341365461847
+    },
+    {
+      "channelId": 5,
+      "platform": "instagram",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 6222158,
+      "audience": null,
+      "videos": 55,
+      "likes": 334455,
+      "reach": 4237438,
+      "engagementRate": 9.55062941333891
+    },
+    {
+      "channelId": 6,
+      "platform": "youtube",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 18898,
+      "audience": 60,
+      "videos": 40,
+      "likes": 476,
+      "engagementRate": 3.782004389173373
+    },
+    {
+      "channelId": 7,
+      "platform": "youtube",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 1050,
+      "audience": 5,
+      "videos": 5,
+      "likes": 23,
+      "engagementRate": 2.380952380952381
+    },
+    {
+      "channelId": 8,
+      "platform": "youtube",
+      "capturedAt": "2026-12-02T03:15:14.946Z",
+      "views": 2316062,
+      "audience": 1000,
+      "videos": 322,
+      "likes": 5623,
+      "engagementRate": 2.853426019870011
     }
   ],
   "trend": [
@@ -487863,9 +488026,9 @@
     {
       "date": "2026-12-02",
       "label": "Dec 2",
-      "youtube": 6636453,
-      "tiktok": 976357,
-      "instagram": 6893677
+      "youtube": 6636454,
+      "tiktok": 976683,
+      "instagram": 6893763
     }
   ],
   "connections": {
@@ -487923,7 +488086,7 @@
   },
   "instagram": {
     "version": 1,
-    "generatedAt": "2026-12-02T03:01:02+00:00",
+    "generatedAt": "2026-12-02T03:15:54+00:00",
     "source": "Instagram Graph API",
     "stale": false,
     "account": {
@@ -487935,18 +488098,18 @@
       "connected": true
     },
     "totals": {
-      "views": 666889,
+      "views": 666897,
       "reach": 508763,
       "likes": 31394,
       "comments": 160,
       "saves": 3359,
       "shares": 3122,
       "totalInteractions": 38700,
-      "totalWatchTimeMs": 20785360003,
+      "totalWatchTimeMs": 20785390312,
       "reels": 52,
-      "averageWatchTimeMs": 31168,
+      "averageWatchTimeMs": 31167,
       "engagementRate": 7.606685234578772,
-      "viewToReachRatio": 1.31080483447106
+      "viewToReachRatio": 1.3108205588849817
     },
     "reels": [
       {
@@ -488447,7 +488610,7 @@
         "title": "The Last Titanic Survivor Couldn't Remember It",
         "url": "https://www.instagram.com/reel/DdXtwBwFem2/",
         "publishedAt": "2026-09-17T01:48:10+0000",
-        "views": 221761,
+        "views": 221767,
         "reach": 178914,
         "likes": 12479,
         "comments": 30,
@@ -488455,9 +488618,9 @@
         "shares": 2122,
         "totalInteractions": 16704,
         "averageWatchTimeMs": 20793,
-        "totalWatchTimeMs": 3712060810,
+        "totalWatchTimeMs": 3712091119,
         "engagementRate": 9.336329186089406,
-        "viewToReachRatio": 1.2394837743273304
+        "viewToReachRatio": 1.2395173099925103
       },
       {
         "id": "18115964719999751",
@@ -488549,7 +488712,7 @@
         "title": "The Loretta Lynn Song Some Country Stations Banned",
         "url": "https://www.instagram.com/reel/DdDHyKIFd61/",
         "publishedAt": "2026-09-09T01:51:35+0000",
-        "views": 205,
+        "views": 207,
         "reach": 169,
         "likes": 7,
         "comments": 0,
@@ -488559,7 +488722,7 @@
         "averageWatchTimeMs": 17835,
         "totalWatchTimeMs": 2960769,
         "engagementRate": 4.733727810650888,
-        "viewToReachRatio": 1.21301775147929
+        "viewToReachRatio": 1.2248520710059172
       },
       {
         "id": "17907003030309327",
@@ -489566,13 +489729,13 @@
         }
       ],
       "errors": [],
-      "staleReason": "Instagram API GET 27762283650100227?fields=id,username,account_type,media_count failed (401): {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 28-Nov-26 17:30:02 PST. The current time is Tuesday, 01-Dec-26 19:00:27 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A5EW-lpeny5Pa8wNdVIrgYu\"}}",
+      "staleReason": "Instagram API GET 27762283650100227?fields=id,username,account_type,media_count failed (401): {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 28-Nov-26 17:30:02 PST. The current time is Tuesday, 01-Dec-26 19:15:19 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AeuKY-8Ac4zn8CKcOuLmPkT\"}}",
       "channelId": 2,
       "channelName": "Anime Countdown Vault"
     },
     {
       "version": 1,
-      "generatedAt": "2026-12-02T03:01:02+00:00",
+      "generatedAt": "2026-12-02T03:15:54+00:00",
       "source": "Instagram Graph API",
       "stale": false,
       "account": {
@@ -489584,18 +489747,18 @@
         "connected": true
       },
       "totals": {
-        "views": 666889,
+        "views": 666897,
         "reach": 508763,
         "likes": 31394,
         "comments": 160,
         "saves": 3359,
         "shares": 3122,
         "totalInteractions": 38700,
-        "totalWatchTimeMs": 20785360003,
+        "totalWatchTimeMs": 20785390312,
         "reels": 52,
-        "averageWatchTimeMs": 31168,
+        "averageWatchTimeMs": 31167,
         "engagementRate": 7.606685234578772,
-        "viewToReachRatio": 1.31080483447106
+        "viewToReachRatio": 1.3108205588849817
       },
       "reels": [
         {
@@ -490096,7 +490259,7 @@
           "title": "The Last Titanic Survivor Couldn't Remember It",
           "url": "https://www.instagram.com/reel/DdXtwBwFem2/",
           "publishedAt": "2026-09-17T01:48:10+0000",
-          "views": 221761,
+          "views": 221767,
           "reach": 178914,
           "likes": 12479,
           "comments": 30,
@@ -490104,9 +490267,9 @@
           "shares": 2122,
           "totalInteractions": 16704,
           "averageWatchTimeMs": 20793,
-          "totalWatchTimeMs": 3712060810,
+          "totalWatchTimeMs": 3712091119,
           "engagementRate": 9.336329186089406,
-          "viewToReachRatio": 1.2394837743273304
+          "viewToReachRatio": 1.2395173099925103
         },
         {
           "id": "18115964719999751",
@@ -490198,7 +490361,7 @@
           "title": "The Loretta Lynn Song Some Country Stations Banned",
           "url": "https://www.instagram.com/reel/DdDHyKIFd61/",
           "publishedAt": "2026-09-09T01:51:35+0000",
-          "views": 205,
+          "views": 207,
           "reach": 169,
           "likes": 7,
           "comments": 0,
@@ -490208,7 +490371,7 @@
           "averageWatchTimeMs": 17835,
           "totalWatchTimeMs": 2960769,
           "engagementRate": 4.733727810650888,
-          "viewToReachRatio": 1.21301775147929
+          "viewToReachRatio": 1.2248520710059172
         },
         {
           "id": "17907003030309327",
@@ -490693,7 +490856,7 @@
     },
     {
       "version": 1,
-      "generatedAt": "2026-12-02T03:01:42+00:00",
+      "generatedAt": "2026-12-02T03:16:26+00:00",
       "source": "Instagram Graph API",
       "stale": false,
       "account": {
@@ -490705,18 +490868,18 @@
         "connected": true
       },
       "totals": {
-        "views": 6222080,
-        "reach": 4237376,
-        "likes": 334452,
+        "views": 6222158,
+        "reach": 4237438,
+        "likes": 334455,
         "comments": 3309,
         "saves": 24245,
         "shares": 34970,
-        "totalInteractions": 404699,
-        "totalWatchTimeMs": 216205380264,
+        "totalInteractions": 404702,
+        "totalWatchTimeMs": 216208032316,
         "reels": 55,
         "averageWatchTimeMs": 34748,
-        "engagementRate": 9.550698356718874,
-        "viewToReachRatio": 1.468380431663369
+        "engagementRate": 9.55062941333891,
+        "viewToReachRatio": 1.4683773544297285
       },
       "reels": [
         {
@@ -490946,16 +491109,16 @@
           "url": "https://www.instagram.com/reel/Desm39XjskU/",
           "publishedAt": "2026-10-20T01:03:12+0000",
           "views": 789,
-          "reach": 560,
+          "reach": 561,
           "likes": 18,
           "comments": 1,
           "saves": 0,
           "shares": 1,
           "totalInteractions": 20,
-          "averageWatchTimeMs": 18880,
-          "totalWatchTimeMs": 10592086,
-          "engagementRate": 3.571428571428571,
-          "viewToReachRatio": 1.4089285714285715
+          "averageWatchTimeMs": 18904,
+          "totalWatchTimeMs": 10624351,
+          "engagementRate": 3.5650623885918007,
+          "viewToReachRatio": 1.4064171122994653
         },
         {
           "id": "18168235426464626",
@@ -491115,7 +491278,7 @@
           "title": "Jalen’s Wife Thought He Played JV 😂",
           "url": "https://www.instagram.com/reel/Dd7rsQUEr-0/",
           "publishedAt": "2026-10-01T01:02:31+0000",
-          "views": 267278,
+          "views": 267281,
           "reach": 162845,
           "likes": 4290,
           "comments": 38,
@@ -491123,9 +491286,9 @@
           "shares": 311,
           "totalInteractions": 5198,
           "averageWatchTimeMs": 33316,
-          "totalWatchTimeMs": 5366010646,
+          "totalWatchTimeMs": 5366052065,
           "engagementRate": 3.191992385397157,
-          "viewToReachRatio": 1.6413030796155854
+          "viewToReachRatio": 1.6413215020418188
         },
         {
           "id": "18125435740852818",
@@ -491251,17 +491414,17 @@
           "title": "Samuel L. Jackson’s Wife Remembers the Proposal Differently 😂",
           "url": "https://www.instagram.com/reel/DdfXCOEDHt7/",
           "publishedAt": "2026-09-20T01:03:15+0000",
-          "views": 4247294,
-          "reach": 2832998,
-          "likes": 261845,
+          "views": 4247357,
+          "reach": 2833057,
+          "likes": 261847,
           "comments": 2044,
           "saves": 18526,
           "shares": 23283,
-          "totalInteractions": 311659,
+          "totalInteractions": 311661,
           "averageWatchTimeMs": 42119,
-          "totalWatchTimeMs": 117591076639,
-          "engagementRate": 11.001031416188786,
-          "viewToReachRatio": 1.49922237855445
+          "totalWatchTimeMs": 117592852325,
+          "engagementRate": 11.00087290866368,
+          "viewToReachRatio": 1.4992133938710022
         },
         {
           "id": "17982970866087799",
@@ -491293,7 +491456,7 @@
           "shares": 1348,
           "totalInteractions": 14304,
           "averageWatchTimeMs": 78621,
-          "totalWatchTimeMs": 16437694291,
+          "totalWatchTimeMs": 16437825234,
           "engagementRate": 6.925870333607708,
           "viewToReachRatio": 1.3577640052292645
         },
@@ -491336,17 +491499,17 @@
           "title": "Do You Know the Story of Dave Chappelle’s Wife?",
           "url": "https://www.instagram.com/reel/DdIMsidjww1/",
           "publishedAt": "2026-09-11T01:11:20+0000",
-          "views": 726051,
+          "views": 726063,
           "reach": 548377,
-          "likes": 34835,
+          "likes": 34836,
           "comments": 433,
           "saves": 2559,
           "shares": 5233,
-          "totalInteractions": 44044,
+          "totalInteractions": 44045,
           "averageWatchTimeMs": 89674,
-          "totalWatchTimeMs": 49672790889,
-          "engagementRate": 8.031700818962136,
-          "viewToReachRatio": 1.323999730112678
+          "totalWatchTimeMs": 49673432565,
+          "engagementRate": 8.031883175260814,
+          "viewToReachRatio": 1.3240216128685194
         },
         {
           "id": "18216670381353377",
@@ -491354,16 +491517,16 @@
           "url": "https://www.instagram.com/reel/DdDDHdTlIN7/",
           "publishedAt": "2026-09-09T01:11:07+0000",
           "views": 5026,
-          "reach": 4064,
+          "reach": 4066,
           "likes": 34,
           "comments": 0,
           "saves": 8,
           "shares": 7,
           "totalInteractions": 50,
-          "averageWatchTimeMs": 50001,
-          "totalWatchTimeMs": 208407301,
-          "engagementRate": 1.2303149606299213,
-          "viewToReachRatio": 1.2367125984251968
+          "averageWatchTimeMs": 49994,
+          "totalWatchTimeMs": 208427690,
+          "engagementRate": 1.2297097884899164,
+          "viewToReachRatio": 1.2361042793900638
         },
         {
           "id": "18191014261403727",
@@ -491446,7 +491609,7 @@
           "shares": 1410,
           "totalInteractions": 9866,
           "averageWatchTimeMs": 61367,
-          "totalWatchTimeMs": 10012744836,
+          "totalWatchTimeMs": 10012754510,
           "engagementRate": 6.310120753172329,
           "viewToReachRatio": 1.4518586266884979
         },
